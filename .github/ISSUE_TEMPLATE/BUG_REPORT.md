@@ -12,7 +12,16 @@ labels: "bug"
 
 ### Steps to Reproduce
 
-<!-- Clear steps that allow us to reproduce the error. -->
+<!--
+Include what is needed to reproduce the bug independently:
+
+* clear steps
+* any necessary example setup
+* relevant links to public resources, if applicable
+* NO sensitive or private information
+
+Reports that cannot be reproduced will be closed.
+-->
 
 1. do this
 2. do that

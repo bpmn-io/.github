@@ -18,7 +18,7 @@ We use our [issue tracker](../issues) for project communication, discussion and 
 
 ### Create an Issue
 
-Please use one of our provided issue templates if you plan to file an issue. This ensures you provide all the details necessary for us to understand and resolve your case.
+Use the relevant issue template and follow its guidance closely.
 
 If you have a question, please [turn to our community forum](https://forum.bpmn.io/) rather than filing an issue.
 
@@ -48,6 +48,8 @@ npm run lint
 ### Create a Pull Request
 
 We use pull requests for feature additions and bug fixes. If you are not yet familiar on how to create a pull request, [read this great guide](https://gun.io/blog/how-to-github-fork-branch-and-pull-request).
+
+Follow the pull request template and its guidance closely.
 
 Some things that make it easier for us to accept your pull requests
 
